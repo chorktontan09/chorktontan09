@@ -1,4 +1,4 @@
-<h2 align="left">Hey 👋 I'm Chork Tontan</h2>
+<h2 align="left">Hey 👋 I'm Chork Tongtan</h2>
 
 <p align="left">
   I'm a third-year Information Technology student passionate about 
