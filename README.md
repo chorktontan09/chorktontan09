@@ -58,8 +58,4 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
 </div>
 
-###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/chorktontan09/chorktontan09/snake-output/snake.svg" alt="Snake animation" />
-
-###
